@@ -1,1 +1,33 @@
 I practice merging today. I am familiar with the processes. This is my first time resolving merge conflict in a terminal, instead of VS code. 
+These are the command I used for this lesson
+
+tymac09@tymacpc:~/branching_practice$ git status
+On branch feature-conflict-b
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   merge_conflict_notes.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+tymac09@tymacpc:~/branching_practice$ git branch -a
+  feature-conflic-a
+* feature-conflict-b
+  main
+  remotes/origin/HEAD -> origin/main
+  remotes/origin/feature-conflic-a
+  remotes/origin/feature-conflict-b
+  remotes/origin/feature-print-hello
+  remotes/origin/feature-print-world
+  remotes/origin/main
+tymac09@tymacpc:~/branching_practice$ git log --oneline --graph --decorate --all
+* f8acc0b (HEAD -> feature-conflict-b, origin/feature-conflict-b) Add merge conflict notes
+*   a91d4b5 Resolve merge conflict in hello.py
+|\
+| * 24856c3 (origin/feature-conflic-a, feature-conflic-a) Change hello.py in feature-conflict-a
+* | 6f90743 Change hello.py in feature-conflic-b
+|/
+* 370257e (origin/main, origin/HEAD, main) added requirements.txt
+* a3a0d78 (origin/feature-print-hello) Created hello.py
+| * 17e2d1e (origin/feature-print-world) Print world
+|/
+* 0e6e21e Initial commit, created README.md
