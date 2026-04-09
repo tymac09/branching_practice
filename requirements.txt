@@ -1,0 +1,58 @@
+// This is a list of commands i used to fulfill the requirements
+
+
+tymac09@tymacpc:~/branching_practice$ git branch
+  feature-print-hello
+  feature-print-world
+* main
+tymac09@tymacpc:~/branching_practice$ git merge feature-print-hello
+Updating 0e6e21e..a3a0d78
+Fast-forward
+ hello.py | 1 +
+ 1 file changed, 1 insertion(+)
+ create mode 100644 hello.py
+tymac09@tymacpc:~/branching_practice$ ls
+README.md  hello.py
+tymac09@tymacpc:~/branching_practice$ git branch --merged
+  feature-print-hello
+* main
+tymac09@tymacpc:~/branching_practice$ git log --oneline --graph --decorate --all
+* 17e2d1e (feature-print-world) Print world
+| * a3a0d78 (HEAD -> main, feature-print-hello) Created hello.py
+|/
+* 0e6e21e Initial commit, created README.md
+tymac09@tymacpc:~/branching_practice$ git push origin main
+Enumerating objects: 6, done.
+Counting objects: 100% (6/6), done.
+Delta compression using up to 8 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (6/6), 518 bytes | 518.00 KiB/s, done.
+Total 6 (delta 0), reused 0 (delta 0), pack-reused 0
+To https://github.com/tymac09/branching_practice.git
+ * [new branch]      main -> main
+tymac09@tymacpc:~/branching_practice$ git branch
+  feature-print-hello
+  feature-print-world
+* main
+tymac09@tymacpc:~/branching_practice$ touch requirements.txt
+tymac09@tymacpc:~/branching_practice$ git push origin feature-print-hello
+git push origin feature-print-world
+Total 0 (delta 0), reused 0 (delta 0), pack-reused 0
+remote:
+remote: Create a pull request for 'feature-print-hello' on GitHub by visiting:
+remote:      https://github.com/tymac09/branching_practice/pull/new/feature-print-hello
+remote:
+To https://github.com/tymac09/branching_practice.git
+ * [new branch]      feature-print-hello -> feature-print-hello
+Enumerating objects: 4, done.
+Counting objects: 100% (4/4), done.
+Delta compression using up to 8 threads
+Compressing objects: 100% (2/2), done.
+Writing objects: 100% (3/3), 292 bytes | 292.00 KiB/s, done.
+Total 3 (delta 0), reused 0 (delta 0), pack-reused 0
+remote:
+remote: Create a pull request for 'feature-print-world' on GitHub by visiting:
+remote:      https://github.com/tymac09/branching_practice/pull/new/feature-print-world
+remote:
+To https://github.com/tymac09/branching_practice.git
+ * [new branch]      feature-print-world -> feature-print-world
