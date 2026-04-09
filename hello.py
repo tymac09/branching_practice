@@ -1,1 +1,1 @@
-print("hello from branch B")
+print("Hello from branch A and branch B")
